@@ -1,0 +1,6 @@
+services:
+  hasbeenreleased:
+    image: hasbeenreleased
+    build:
+      context: .
+      dockerfile: ./Dockerfile
